@@ -1046,8 +1046,8 @@ LOLTMNT01_405674,2026-06-14 08:07:17,LJL,1,FENNEL,Rising Gaming,3,2,win,Rising G
 LOLTMNT04_172778,2026-06-14 10:13:14,VCS,1,1TAP Dino,SN CyberCore Esports,3,2,win,SN CyberCore Esports|1TAP Dino|SN CyberCore Esports|1TAP Dino|1TAP Dino,1502.9,1506.5,1427.7,1424.1,3.6,3.6,False
 LOLTMNT01_404764,2026-06-14 16:08:00,EWC,0,LØS,RED Canids,3,0,win,LØS|LØS|LØS,1572.9,1616.6,1594.0,1550.3,43.7,43.7,False
 LOLTMNT01_405807,2026-06-14 20:16:15,LCS,1,LYON,Team Liquid,3,0,win,LYON|LYON|LYON,1634.9,1676.4,1636.6,1595.2,41.5,41.5,False
-LOLTMNT01_408160,2026-06-19 10:23:05,VCS,1,1TAP Dino,ZEN Esports,3,1,win,1TAP Dino|1TAP Dino|ZEN Esports|1TAP Dino,1506.5,1535.8,1532.7,1503.4,29.2,29.2,False
-LOLTMNT01_407158,2026-06-20 10:06:13,VCS,1,Saigon Warriors,1TAP Dino,3,0,win,Saigon Warriors|Saigon Warriors|Saigon Warriors,1669.2,1695.7,1535.8,1509.2,26.5,26.5,False
+LOLTMNT01_408160,2026-06-19 10:23:05,VCS,1,1TAP Dino,ZEN Esports,3,2,win,1TAP Dino|1TAP Dino|ZEN Esports|ZEN Esports|1TAP Dino,1506.5,1522.0,1532.7,1517.2,15.4,15.4,False
+LOLTMNT01_407158,2026-06-20 10:06:13,VCS,1,Saigon Warriors,1TAP Dino,3,0,win,Saigon Warriors|Saigon Warriors|Saigon Warriors,1669.2,1694.3,1522.0,1496.8,25.2,25.2,False
 LOLTMNT01_412882,2026-06-28 03:10:49,MSI,0,T1,Team Liquid,3,0,win,T1|T1|T1,1706.3,1735.1,1595.2,1566.4,28.8,28.8,False
 LOLTMNT01_411913,2026-06-28 06:02:27,MSI,0,Karmine Corp,Deep Cross Gaming,3,0,win,Karmine Corp|Karmine Corp|Karmine Corp,1698.0,1726.2,1580.9,1552.7,28.2,28.2,False
 LOLTMNT01_413227,2026-06-29 03:09:11,MSI,0,T1,Karmine Corp,3,0,win,T1|T1|T1,1735.1,1775.3,1726.2,1686.0,40.2,40.2,False
@@ -1197,7 +1197,7 @@ LOLTMNT01_438592,2026-08-06 10:15:34,LCK,0,T1,Dplus Kia,2,0,win,T1|T1,1738.4,176
 13397-13397_game_1,2026-08-07 07:20:16,LPL,0,JD Gaming,EDward Gaming,2,0,win,JD Gaming|JD Gaming,1524.3,1541.2,1369.5,1352.7,16.8,16.8,False
 LOLTMNT01_437976,2026-08-07 08:07:40,LCK,0,Gen.G,KT Rolster,2,0,win,Gen.G|Gen.G,1712.5,1731.2,1584.3,1565.6,18.7,18.7,False
 LOLTMNT01_439053,2026-08-07 09:16:22,LCP,0,GAM Esports,DetonatioN FocusMe,3,0,win,GAM Esports|GAM Esports|GAM Esports,1508.2,1529.0,1314.3,1293.4,20.9,20.9,False
-13398-13398_game_1,2026-08-07 09:43:42,LPL,0,Team WE,ThunderTalk Gaming,1,1,draw,ThunderTalk Gaming|Team WE,1595.5,1587.4,1479.6,1487.7,-8.1,8.1,False
+13398-13398_game_1,2026-08-07 09:43:42,LPL,0,ThunderTalk Gaming,Team WE,2,1,win,ThunderTalk Gaming|Team WE|ThunderTalk Gaming,1479.6,1506.9,1595.5,1568.2,27.3,27.3,True
 LOLTMNT01_440028,2026-08-07 10:11:30,LCK,0,HANJIN BRION,BNK FEARX,2,0,win,HANJIN BRION|HANJIN BRION,1371.7,1405.5,1434.5,1400.7,33.9,33.9,False
 13399-13399_game_1,2026-08-07 12:49:11,LPL,0,Top Esports,Bilibili Gaming,2,0,win,Top Esports|Top Esports,1628.2,1667.5,1760.8,1721.5,39.3,39.3,True
 LOLTMNT04_182459,2026-08-07 15:10:01,LEC,0,GiantX,Shifters,2,1,win,GiantX|Shifters|GiantX,1490.5,1494.1,1402.4,1398.8,3.6,3.6,False
@@ -1219,9 +1219,9 @@ LOLTMNT01_440580,2026-08-08 22:36:20,LCS,0,Shopify Rebellion,Sentinels,2,1,win,S
 13403-13403_game_1,2026-08-09 07:15:30,LPL,0,Invictus Gaming,LNG Esports,2,0,win,Invictus Gaming|Invictus Gaming,1474.8,1500.8,1441.9,1415.9,26.0,26.0,False
 LOLTMNT01_439669,2026-08-09 08:07:07,LCK,0,Dplus Kia,KT Rolster,2,1,win,KT Rolster|Dplus Kia|Dplus Kia,1713.8,1713.1,1565.6,1566.4,-0.7,0.7,False
 LOLTMNT01_439697,2026-08-09 09:23:45,LCP,0,CTBC Flying Oyster,Ground Zero Gaming,3,1,win,Ground Zero Gaming|CTBC Flying Oyster|CTBC Flying Oyster|CTBC Flying Oyster,1475.1,1491.7,1386.5,1369.9,16.6,16.6,False
-13404-13404_game_1,2026-08-09 09:29:08,LPL,0,Top Esports,ThunderTalk Gaming,2,0,win,Top Esports|Top Esports,1667.5,1682.7,1487.7,1472.5,15.2,15.2,False
+13404-13404_game_1,2026-08-09 09:29:08,LPL,0,Top Esports,ThunderTalk Gaming,2,0,win,Top Esports|Top Esports,1667.5,1684.0,1506.9,1490.4,16.5,16.5,False
 LOLTMNT01_439728,2026-08-09 11:01:09,LCK,0,BNK FEARX,Kiwoom DRX,2,0,win,BNK FEARX|BNK FEARX,1400.7,1431.7,1429.1,1398.1,31.1,31.1,False
-13405-13405_game_1,2026-08-09 11:33:03,LPL,0,JD Gaming,Team WE,2,0,win,JD Gaming|JD Gaming,1541.2,1573.7,1587.4,1554.9,32.5,32.5,False
+13405-13405_game_1,2026-08-09 11:33:03,LPL,0,JD Gaming,Team WE,2,0,win,JD Gaming|JD Gaming,1541.2,1572.1,1568.2,1537.3,30.9,30.9,False
 LOLTMNT04_181649,2026-08-09 15:08:47,LEC,0,G2 Esports,Team Heretics,2,0,win,G2 Esports|G2 Esports,1679.1,1685.4,1309.7,1303.4,6.3,6.3,False
 LOLTMNT01_440847,2026-08-09 16:08:11,CBLOL,0,LOUD,Keyd Stars,2,0,win,LOUD|LOUD,1493.2,1524.0,1518.3,1487.5,30.8,30.8,False
 LOLTMNT04_181671,2026-08-09 16:56:02,LEC,0,Karmine Corp,Fnatic,2,0,win,Karmine Corp|Karmine Corp,1723.4,1731.4,1400.7,1392.8,7.9,7.9,False
@@ -1240,39 +1240,39 @@ LOLTMNT01_441574,2026-08-11 10:51:41,PCS,0,Frank Esports,SillySilly Gaming,2,1,w
 LOLTMNT01_442886,2026-08-12 08:07:18,LCK,0,DN SOOPers,Nongshim RedForce,2,1,win,Nongshim RedForce|DN SOOPers|DN SOOPers,1273.1,1298.7,1354.3,1328.7,25.6,25.6,True
 13406-13406_game_1,2026-08-12 09:18:29,LPL,0,Anyone's Legend,EDward Gaming,2,1,win,EDward Gaming|Anyone's Legend|Anyone's Legend,1636.6,1623.1,1346.4,1359.9,-13.5,13.5,False
 LOLTMNT01_441955,2026-08-12 11:02:08,LCK,0,Dplus Kia,KT Rolster,2,0,win,Dplus Kia|Dplus Kia,1713.1,1730.5,1566.4,1549.0,17.4,17.4,False
-13407-13407_game_1,2026-08-12 12:48:07,LPL,0,JD Gaming,Bilibili Gaming,2,1,win,Bilibili Gaming|JD Gaming|JD Gaming,1573.7,1607.1,1727.8,1694.4,33.4,33.4,True
+13407-13407_game_1,2026-08-12 12:48:07,LPL,0,JD Gaming,Bilibili Gaming,2,1,win,Bilibili Gaming|JD Gaming|JD Gaming,1572.1,1605.7,1727.8,1694.3,33.6,33.6,True
 13408-13408_game_1,2026-08-13 07:13:35,LPL,0,Ninjas in Pyjamas,Weibo Gaming,2,1,win,Ninjas in Pyjamas|Weibo Gaming|Ninjas in Pyjamas,1558.0,1563.7,1488.2,1482.5,5.7,5.7,False
 LOLTMNT01_443225,2026-08-13 08:06:50,LCK,0,BNK FEARX,Kiwoom DRX,2,1,win,Kiwoom DRX|BNK FEARX|BNK FEARX,1431.7,1443.9,1398.1,1385.9,12.2,12.2,False
 LOLTMNT01_443254,2026-08-13 09:19:30,LCP,0,GAM Esports,Deep Cross Gaming,3,1,win,Deep Cross Gaming|GAM Esports|GAM Esports|GAM Esports,1529.0,1551.1,1477.6,1455.6,22.1,22.1,False
-13409-13409_game_1,2026-08-13 10:30:13,LPL,0,LGD Gaming,Top Esports,2,0,win,LGD Gaming|LGD Gaming,1411.7,1460.0,1682.7,1634.5,48.2,48.2,True
+13409-13409_game_1,2026-08-13 10:30:13,LPL,0,LGD Gaming,Top Esports,2,0,win,LGD Gaming|LGD Gaming,1411.7,1460.1,1684.0,1635.7,48.3,48.3,True
 LOLTMNT01_444239,2026-08-13 11:04:48,LCK,0,Gen.G,Hanwha Life Esports,2,0,win,Gen.G|Gen.G,1731.2,1759.9,1731.1,1702.4,28.7,28.7,False
-13410-13410_game_1,2026-08-13 13:04:05,LPL,0,Bilibili Gaming,ThunderTalk Gaming,2,0,win,Bilibili Gaming|Bilibili Gaming,1694.4,1707.1,1472.5,1459.8,12.7,12.7,False
-13411-13411_game_1,2026-08-14 07:13:20,LPL,0,LGD Gaming,EDward Gaming,2,0,win,LGD Gaming|LGD Gaming,1460.0,1480.7,1359.9,1339.1,20.7,20.7,False
+13410-13410_game_1,2026-08-13 13:04:05,LPL,0,Bilibili Gaming,ThunderTalk Gaming,2,0,win,Bilibili Gaming|Bilibili Gaming,1694.3,1708.0,1490.4,1476.7,13.7,13.7,False
+13411-13411_game_1,2026-08-14 07:13:20,LPL,0,LGD Gaming,EDward Gaming,2,0,win,LGD Gaming|LGD Gaming,1460.1,1480.8,1359.9,1339.2,20.7,20.7,False
 LOLTMNT01_443574,2026-08-14 08:08:00,LCK,0,Dplus Kia,T1,2,1,win,T1|Dplus Kia|Dplus Kia,1730.5,1748.3,1744.3,1726.5,17.8,17.8,False
-13412-13412_game_1,2026-08-14 09:09:44,LPL,0,Team WE,Top Esports,2,0,win,Team WE|Team WE,1554.9,1590.1,1634.5,1599.3,35.2,35.2,True
+13412-13412_game_1,2026-08-14 09:09:44,LPL,0,Team WE,Top Esports,2,0,win,Team WE|Team WE,1537.3,1574.0,1635.7,1599.0,36.7,36.7,True
 LOLTMNT01_443605,2026-08-14 09:22:58,LCP,0,CTBC Flying Oyster,MVK Esports,3,2,win,MVK Esports|MVK Esports|CTBC Flying Oyster|CTBC Flying Oyster|CTBC Flying Oyster,1491.7,1514.4,1510.6,1487.9,22.7,22.7,False
-13413-13413_game_1,2026-08-14 11:16:17,LPL,0,Anyone's Legend,JD Gaming,2,1,win,JD Gaming|Anyone's Legend|Anyone's Legend,1623.1,1637.4,1607.1,1592.8,14.3,14.3,False
+13413-13413_game_1,2026-08-14 11:16:17,LPL,0,Anyone's Legend,JD Gaming,2,1,win,JD Gaming|Anyone's Legend|Anyone's Legend,1623.1,1637.2,1605.7,1591.5,14.1,14.1,False
 LOLTMNT01_444599,2026-08-14 11:28:48,LCK,0,Nongshim RedForce,HANJIN BRION,2,0,win,Nongshim RedForce|Nongshim RedForce,1328.7,1363.7,1405.5,1370.5,35.0,35.0,True
 LOLTMNT05_218045,2026-08-14 15:07:55,LEC,0,SK Gaming,Shifters,2,0,win,SK Gaming|SK Gaming,1393.2,1422.4,1398.8,1369.6,29.2,29.2,False
 LOLTMNT05_218052,2026-08-14 17:02:02,LEC,0,Team Vitality,GiantX,2,1,win,Team Vitality|GiantX|Team Vitality,1514.3,1529.5,1525.7,1510.6,15.2,15.2,False
 13414-13414_game_1,2026-08-15 07:13:13,LPL,0,Ninjas in Pyjamas,LNG Esports,2,1,win,Ninjas in Pyjamas|LNG Esports|Ninjas in Pyjamas,1563.7,1560.9,1415.9,1418.7,-2.8,2.8,False
 LOLTMNT01_443758,2026-08-15 08:08:03,LCK,0,Hanwha Life Esports,KT Rolster,2,1,win,KT Rolster|Hanwha Life Esports|Hanwha Life Esports,1702.4,1701.1,1549.0,1550.3,-1.3,1.3,False
 LOLTMNT01_443784,2026-08-15 09:22:54,LCP,0,Ground Zero Gaming,DetonatioN FocusMe,3,0,win,Ground Zero Gaming|Ground Zero Gaming|Ground Zero Gaming,1369.9,1402.4,1293.4,1260.9,32.5,32.5,False
-13415-13415_game_1,2026-08-15 10:04:27,LPL,0,Anyone's Legend,ThunderTalk Gaming,2,1,win,ThunderTalk Gaming|Anyone's Legend|Anyone's Legend,1637.4,1633.6,1459.8,1463.5,-3.7,3.7,False
+13415-13415_game_1,2026-08-15 10:04:27,LPL,0,Anyone's Legend,ThunderTalk Gaming,2,1,win,ThunderTalk Gaming|Anyone's Legend|Anyone's Legend,1637.2,1635.2,1476.7,1478.7,-2.0,2.0,False
 LOLTMNT01_444760,2026-08-15 11:08:43,LCK,0,DN SOOPers,BNK FEARX,2,0,win,DN SOOPers|DN SOOPers,1298.7,1339.0,1443.9,1403.6,40.3,40.3,True
-13416-13416_game_1,2026-08-15 13:09:39,LPL,0,Bilibili Gaming,Team WE,2,0,win,Bilibili Gaming|Bilibili Gaming,1707.1,1726.6,1590.1,1570.6,19.5,19.5,False
+13416-13416_game_1,2026-08-15 13:09:39,LPL,0,Bilibili Gaming,Team WE,2,0,win,Bilibili Gaming|Bilibili Gaming,1708.0,1726.3,1574.0,1555.7,18.3,18.3,False
 LOLTMNT05_218159,2026-08-15 15:07:14,LEC,0,Fnatic,SK Gaming,2,0,win,Fnatic|Fnatic,1392.8,1423.9,1422.4,1391.2,31.2,31.2,False
 LOLTMNT02_450511,2026-08-15 16:11:31,CBLOL,0,FURIA,RED Canids,2,1,win,FURIA|RED Canids|FURIA,1553.3,1558.5,1479.3,1474.1,5.2,5.2,False
 LOLTMNT05_217160,2026-08-15 17:02:23,LEC,0,G2 Esports,Shifters,2,0,win,G2 Esports|G2 Esports,1702.0,1709.6,1369.6,1362.1,7.6,7.6,False
 LOLTMNT02_449463,2026-08-15 18:54:06,CBLOL,0,LØS,Keyd Stars,2,0,win,LØS|LØS,1673.2,1688.1,1487.5,1472.6,14.8,14.8,False
 LOLTMNT02_449488,2026-08-15 20:08:26,LCS,0,Team Liquid,Disguised,2,0,win,Team Liquid|Team Liquid,1687.0,1693.9,1336.2,1329.3,6.9,6.9,False
 LOLTMNT02_450615,2026-08-15 21:49:02,LCS,0,Shopify Rebellion,Dignitas,2,1,win,Dignitas|Shopify Rebellion|Shopify Rebellion,1408.7,1416.3,1335.3,1327.8,7.5,7.5,False
-13417-13417_game_1,2026-08-16 07:13:19,LPL,0,LGD Gaming,JD Gaming,2,1,win,JD Gaming|LGD Gaming|LGD Gaming,1480.7,1509.7,1592.8,1563.8,29.0,29.0,True
+13417-13417_game_1,2026-08-16 07:13:19,LPL,0,LGD Gaming,JD Gaming,2,1,win,JD Gaming|LGD Gaming|LGD Gaming,1480.8,1509.7,1591.5,1562.7,28.9,28.9,True
 LOLTMNT01_444860,2026-08-16 08:07:26,LCK,0,Gen.G,T1,2,0,win,Gen.G|Gen.G,1759.9,1785.9,1726.5,1700.5,26.0,26.0,False
 LOLTMNT01_444879,2026-08-16 09:17:23,LCP,0,CTBC Flying Oyster,Team Secret Whales,3,2,win,Team Secret Whales|CTBC Flying Oyster|Team Secret Whales|CTBC Flying Oyster|CTBC Flying Oyster,1514.4,1562.1,1693.8,1646.0,47.7,47.7,True
 13418-13418_game_1,2026-08-16 10:11:59,LPL,0,Invictus Gaming,Weibo Gaming,2,1,win,Invictus Gaming|Weibo Gaming|Invictus Gaming,1500.8,1512.5,1482.5,1470.9,11.7,11.7,False
 LOLTMNT01_443931,2026-08-16 10:44:01,LCK,0,HANJIN BRION,Kiwoom DRX,2,1,win,HANJIN BRION|Kiwoom DRX|HANJIN BRION,1370.5,1386.2,1385.9,1370.2,15.6,15.6,False
-13419-13419_game_1,2026-08-16 13:32:10,LPL,0,Top Esports,EDward Gaming,2,0,win,Top Esports|Top Esports,1599.3,1610.0,1339.1,1328.5,10.7,10.7,False
+13419-13419_game_1,2026-08-16 13:32:10,LPL,0,Top Esports,EDward Gaming,2,0,win,Top Esports|Top Esports,1599.0,1609.7,1339.2,1328.4,10.7,10.7,False
 LOLTMNT05_218255,2026-08-16 15:08:31,LEC,0,Movistar KOI,Natus Vincere,2,0,win,Movistar KOI|Movistar KOI,1498.4,1528.0,1509.9,1480.2,29.7,29.7,False
 LOLTMNT02_450785,2026-08-16 16:10:55,CBLOL,0,LOUD,Leviatan,2,0,win,LOUD|LOUD,1524.0,1537.9,1323.1,1309.2,13.9,13.9,False
 LOLTMNT05_217247,2026-08-16 17:11:28,LEC,0,Fnatic,G2 Esports,2,0,win,Fnatic|Fnatic,1423.9,1472.9,1709.6,1660.6,49.0,49.0,True
@@ -1286,40 +1286,40 @@ LOLTMNT05_218317,2026-08-17 16:46:47,LEC,0,Karmine Corp,GiantX,2,0,win,Karmine C
 LOLTMNT01_445047,2026-08-18 09:03:33,PCS,0,Frank Esports,CTBC Flying Oyster Academy,2,0,win,Frank Esports|Frank Esports,1595.9,1627.5,1630.8,1599.2,31.6,31.6,False
 13422-13422_game_1,2026-08-19 07:13:05,LPL,0,Weibo Gaming,LNG Esports,2,1,win,Weibo Gaming|LNG Esports|Weibo Gaming,1470.9,1478.6,1418.7,1411.0,7.7,7.7,False
 LOLTMNT02_452633,2026-08-19 08:05:49,LCK,0,Gen.G,KT Rolster,2,1,win,Gen.G|KT Rolster|Gen.G,1785.9,1775.1,1550.3,1561.1,-10.8,10.8,False
-13420-13420_game_1,2026-08-19 10:26:10,LPL,0,Top Esports,Anyone's Legend,2,1,win,Top Esports|Anyone's Legend|Top Esports,1610.0,1626.6,1633.6,1617.0,16.6,16.6,False
+13420-13420_game_1,2026-08-19 10:26:10,LPL,0,Top Esports,Anyone's Legend,2,1,win,Top Esports|Anyone's Legend|Top Esports,1609.7,1626.5,1635.2,1618.3,16.8,16.8,False
 LOLTMNT02_451827,2026-08-19 11:22:14,LCK,0,HANJIN BRION,DN SOOPers,2,0,win,HANJIN BRION|HANJIN BRION,1386.2,1411.0,1339.0,1314.1,24.9,24.9,False
-13421-13421_game_1,2026-08-19 13:34:17,LPL,0,EDward Gaming,Team WE,2,0,win,EDward Gaming|EDward Gaming,1328.5,1375.1,1570.6,1524.0,46.6,46.6,True
+13421-13421_game_1,2026-08-19 13:34:17,LPL,0,EDward Gaming,Team WE,2,0,win,EDward Gaming|EDward Gaming,1328.4,1374.2,1555.7,1510.0,45.8,45.8,True
 LOLTMNT02_454038,2026-08-20 08:07:41,LCK,0,Hanwha Life Esports,Dplus Kia,2,0,win,Hanwha Life Esports|Hanwha Life Esports,1701.1,1733.7,1748.3,1715.7,32.6,32.6,False
 LOLTMNT02_453185,2026-08-20 09:12:07,LCP,0,CTBC Flying Oyster,MVK Esports,3,0,win,CTBC Flying Oyster|CTBC Flying Oyster|CTBC Flying Oyster,1562.1,1594.9,1487.9,1455.1,32.8,32.8,False
-13423-13423_game_1,2026-08-20 09:14:25,LPL,0,JD Gaming,ThunderTalk Gaming,2,1,win,ThunderTalk Gaming|JD Gaming|JD Gaming,1563.8,1568.3,1463.5,1459.1,4.5,4.5,False
+13423-13423_game_1,2026-08-20 09:14:25,LPL,0,JD Gaming,ThunderTalk Gaming,2,1,win,ThunderTalk Gaming|JD Gaming|JD Gaming,1562.7,1569.0,1478.7,1472.4,6.3,6.3,False
 LOLTMNT02_454084,2026-08-20 10:33:18,LCK,0,Nongshim RedForce,Kiwoom DRX,2,0,win,Nongshim RedForce|Nongshim RedForce,1363.7,1392.9,1370.2,1341.0,29.2,29.2,False
-13424-13424_game_1,2026-08-20 12:18:24,LPL,0,Bilibili Gaming,LGD Gaming,2,1,win,LGD Gaming|Bilibili Gaming|Bilibili Gaming,1726.6,1719.1,1509.7,1517.2,-7.5,7.5,False
-13425-13425_game_1,2026-08-21 07:12:49,LPL,0,EDward Gaming,ThunderTalk Gaming,2,0,win,EDward Gaming|EDward Gaming,1375.1,1410.7,1459.1,1423.5,35.6,35.6,True
+13424-13424_game_1,2026-08-20 12:18:24,LPL,0,Bilibili Gaming,LGD Gaming,2,1,win,LGD Gaming|Bilibili Gaming|Bilibili Gaming,1726.3,1718.8,1509.7,1517.1,-7.5,7.5,False
+13425-13425_game_1,2026-08-21 07:12:49,LPL,0,EDward Gaming,ThunderTalk Gaming,2,0,win,EDward Gaming|EDward Gaming,1374.2,1410.9,1472.4,1435.7,36.7,36.7,True
 LOLTMNT02_457093,2026-08-21 08:07:26,LCK,0,BNK FEARX,HANJIN BRION,2,1,win,BNK FEARX|HANJIN BRION|BNK FEARX,1403.6,1418.3,1411.0,1396.3,14.7,14.7,False
 LOLTMNT02_457135,2026-08-21 09:11:54,LCP,0,Team Secret Whales,GAM Esports,3,1,win,GAM Esports|Team Secret Whales|Team Secret Whales|Team Secret Whales,1646.0,1661.7,1551.1,1535.4,15.7,15.7,False
-13426-13426_game_1,2026-08-21 09:25:54,LPL,0,Team WE,Anyone's Legend,2,1,win,Anyone's Legend|Team WE|Team WE,1524.0,1550.9,1617.0,1590.1,26.9,26.9,True
+13426-13426_game_1,2026-08-21 09:25:54,LPL,0,Team WE,Anyone's Legend,2,1,win,Anyone's Legend|Team WE|Team WE,1510.0,1538.6,1618.3,1589.7,28.6,28.6,True
 LOLTMNT02_457183,2026-08-21 11:24:11,LCK,0,T1,KT Rolster,2,1,win,KT Rolster|T1|T1,1700.5,1700.7,1561.1,1560.9,0.2,0.2,False
-13427-13427_game_1,2026-08-21 12:34:16,LPL,0,Bilibili Gaming,Top Esports,2,0,win,Bilibili Gaming|Bilibili Gaming,1719.1,1740.4,1626.6,1605.3,21.3,21.3,False
+13427-13427_game_1,2026-08-21 12:34:16,LPL,0,Bilibili Gaming,Top Esports,2,0,win,Bilibili Gaming|Bilibili Gaming,1718.8,1740.1,1626.5,1605.2,21.3,21.3,False
 LOLTMNT05_219021,2026-08-21 15:08:45,LEC,0,Team Heretics,SK Gaming,2,0,win,Team Heretics|Team Heretics,1288.0,1325.1,1391.2,1354.2,37.1,37.1,True
 LOLTMNT05_219039,2026-08-21 17:00:45,LEC,0,Team Vitality,Natus Vincere,2,1,win,Team Vitality|Natus Vincere|Team Vitality,1529.5,1539.3,1495.6,1485.8,9.8,9.8,False
-13428-13428_game_1,2026-08-22 07:11:49,LPL,0,LGD Gaming,Team WE,2,1,win,Team WE|LGD Gaming|LGD Gaming,1517.2,1537.4,1550.9,1530.8,20.1,20.1,False
+13428-13428_game_1,2026-08-22 07:11:49,LPL,0,LGD Gaming,Team WE,2,1,win,Team WE|LGD Gaming|LGD Gaming,1517.1,1535.8,1538.6,1519.9,18.7,18.7,False
 LOLTMNT02_456427,2026-08-22 08:08:17,LCK,0,Dplus Kia,Gen.G,2,1,win,Gen.G|Dplus Kia|Dplus Kia,1715.7,1738.8,1775.1,1751.9,23.1,23.1,False
 LOLTMNT02_456455,2026-08-22 09:14:10,LCP,0,MVK Esports,GAM Esports,3,2,win,GAM Esports|MVK Esports|GAM Esports|MVK Esports|MVK Esports,1455.1,1486.6,1535.4,1503.9,31.5,31.5,True
 13429-13429_game_1,2026-08-22 10:08:15,LPL,0,Ninjas in Pyjamas,Invictus Gaming,2,0,win,Ninjas in Pyjamas|Ninjas in Pyjamas,1560.9,1585.7,1512.5,1487.7,24.8,24.8,False
 LOLTMNT02_457532,2026-08-22 11:31:02,LCK,0,DN SOOPers,Kiwoom DRX,2,0,win,DN SOOPers|DN SOOPers,1314.1,1345.0,1341.0,1310.1,30.9,30.9,False
-13430-13430_game_1,2026-08-22 12:10:59,LPL,0,JD Gaming,Top Esports,2,0,win,JD Gaming|JD Gaming,1568.3,1600.0,1605.3,1573.5,31.8,31.8,False
+13430-13430_game_1,2026-08-22 12:10:59,LPL,0,JD Gaming,Top Esports,2,0,win,JD Gaming|JD Gaming,1569.0,1600.7,1605.2,1573.5,31.7,31.7,False
 LOLTMNT05_219068,2026-08-22 15:07:24,LEC,0,Fnatic,Shifters,2,0,win,Fnatic|Fnatic,1472.9,1492.8,1362.1,1342.1,19.9,19.9,False
 LOLTMNT02_457619,2026-08-22 16:10:38,CBLOL,0,Keyd Stars,Leviatan,2,0,win,Keyd Stars|Keyd Stars,1472.6,1488.9,1309.2,1292.9,16.3,16.3,False
 LOLTMNT05_220098,2026-08-22 17:04:29,LEC,0,SK Gaming,Movistar KOI,2,0,win,SK Gaming|SK Gaming,1354.2,1396.5,1528.0,1485.7,42.3,42.3,True
 LOLTMNT02_456624,2026-08-22 17:57:35,CBLOL,0,FURIA,paiN Gaming,2,0,win,FURIA|FURIA,1558.5,1575.8,1409.9,1392.7,17.3,17.3,False
 LOLTMNT02_456676,2026-08-22 20:08:10,LCS,0,Sentinels,FlyQuest,2,0,win,Sentinels|Sentinels,1505.6,1533.9,1500.4,1472.1,28.3,28.3,False
 LOLTMNT02_456695,2026-08-22 21:49:44,LCS,0,Disguised,Dignitas,2,0,win,Disguised|Disguised,1329.3,1357.8,1327.8,1299.2,28.6,28.6,False
-13431-13431_game_1,2026-08-23 07:12:51,LPL,0,LGD Gaming,ThunderTalk Gaming,2,0,win,LGD Gaming|LGD Gaming,1537.4,1557.1,1423.5,1403.8,19.7,19.7,False
+13431-13431_game_1,2026-08-23 07:12:51,LPL,0,LGD Gaming,ThunderTalk Gaming,2,0,win,LGD Gaming|LGD Gaming,1535.8,1556.6,1435.7,1415.0,20.7,20.7,False
 LOLTMNT02_456749,2026-08-23 08:07:42,LCK,0,Hanwha Life Esports,T1,2,0,win,Hanwha Life Esports|Hanwha Life Esports,1733.7,1759.7,1700.7,1674.7,26.0,26.0,False
 LOLTMNT05_220110,2026-08-23 09:12:31,LCP,0,Team Secret Whales,CTBC Flying Oyster,3,0,win,Team Secret Whales|Team Secret Whales|Team Secret Whales,1661.7,1695.3,1594.9,1561.3,33.6,33.6,False
-13432-13432_game_1,2026-08-23 09:33:11,LPL,0,JD Gaming,EDward Gaming,2,1,win,JD Gaming|EDward Gaming|JD Gaming,1600.0,1593.2,1410.7,1417.5,-6.8,6.8,False
+13432-13432_game_1,2026-08-23 09:33:11,LPL,0,JD Gaming,EDward Gaming,2,1,win,JD Gaming|EDward Gaming|JD Gaming,1600.7,1593.9,1410.9,1417.7,-6.8,6.8,False
 LOLTMNT02_457803,2026-08-23 10:20:23,LCK,0,Nongshim RedForce,BNK FEARX,2,1,win,BNK FEARX|Nongshim RedForce|Nongshim RedForce,1392.9,1412.1,1418.3,1399.2,19.2,19.2,False
-13433-13433_game_1,2026-08-23 12:28:51,LPL,0,Bilibili Gaming,Anyone's Legend,2,1,win,Anyone's Legend|Bilibili Gaming|Bilibili Gaming,1740.4,1739.5,1590.1,1591.0,-1.0,1.0,False
+13433-13433_game_1,2026-08-23 12:28:51,LPL,0,Bilibili Gaming,Anyone's Legend,2,1,win,Anyone's Legend|Bilibili Gaming|Bilibili Gaming,1740.1,1739.2,1589.7,1590.7,-1.0,1.0,False
 LOLTMNT05_220135,2026-08-23 15:08:05,LEC,0,GiantX,Team Heretics,2,0,win,GiantX|GiantX,1497.8,1513.5,1325.1,1309.5,15.7,15.7,False
 LOLTMNT02_456877,2026-08-23 16:10:45,CBLOL,0,RED Canids,Fluxo W7M,2,0,win,RED Canids|RED Canids,1474.1,1494.7,1372.8,1352.2,20.7,20.7,False
 LOLTMNT05_220147,2026-08-23 17:21:07,LEC,0,Karmine Corp,Shifters,2,1,win,Shifters|Karmine Corp|Karmine Corp,1744.1,1723.9,1342.1,1362.4,-20.3,20.3,False
@@ -1330,14 +1330,14 @@ LOLTMNT05_220182,2026-08-24 15:07:41,LEC,0,Natus Vincere,Fnatic,2,0,win,Natus Vi
 LOLTMNT05_219177,2026-08-24 17:12:18,LEC,0,GiantX,G2 Esports,2,1,win,G2 Esports|GiantX|GiantX,1513.5,1546.2,1660.6,1627.9,32.7,32.7,True
 LOLTMNT02_459552,2026-08-26 08:08:21,LCK,1,KT Rolster,HANJIN BRION,3,2,win,KT Rolster|HANJIN BRION|HANJIN BRION|KT Rolster|KT Rolster,1560.9,1547.6,1396.3,1409.7,-13.4,13.4,False
 LOLTMNT02_458778,2026-08-27 08:07:15,LCK,1,BNK FEARX,Nongshim RedForce,3,1,win,Nongshim RedForce|BNK FEARX|BNK FEARX|BNK FEARX,1399.2,1430.9,1412.1,1380.4,31.7,31.7,False
-13492-13492_game_1,2026-08-28 06:12:13,LPL,1,Ninjas in Pyjamas,EDward Gaming,3,0,win,Ninjas in Pyjamas|Ninjas in Pyjamas|Ninjas in Pyjamas,1585.7,1608.8,1417.5,1394.3,23.2,23.2,False
+13492-13492_game_1,2026-08-28 06:12:13,LPL,1,Ninjas in Pyjamas,EDward Gaming,3,0,win,Ninjas in Pyjamas|Ninjas in Pyjamas|Ninjas in Pyjamas,1585.7,1608.9,1417.7,1394.5,23.2,23.2,False
 LOLTMNT02_461046,2026-08-28 08:06:46,LCK,1,BNK FEARX,HANJIN BRION,3,2,win,BNK FEARX|HANJIN BRION|HANJIN BRION|BNK FEARX|BNK FEARX,1430.9,1442.3,1409.7,1398.3,11.4,11.4,False
-13493-13493_game_1,2026-08-28 09:13:37,LPL,1,Invictus Gaming,ThunderTalk Gaming,3,0,win,Invictus Gaming|Invictus Gaming|Invictus Gaming,1487.7,1519.4,1403.8,1372.1,31.7,31.7,False
+13493-13493_game_1,2026-08-28 09:13:37,LPL,1,Invictus Gaming,ThunderTalk Gaming,3,0,win,Invictus Gaming|Invictus Gaming|Invictus Gaming,1487.7,1520.6,1415.0,1382.0,32.9,32.9,False
 LOLTMNT04_189037,2026-08-28 15:12:47,LEC,0,Shifters,Team Heretics,2,0,win,Shifters|Shifters,1362.4,1386.8,1309.5,1285.1,24.4,24.4,False
 LOLTMNT04_188061,2026-08-28 16:52:50,LEC,0,Team Vitality,Fnatic,2,1,win,Fnatic|Team Vitality|Team Vitality,1539.3,1546.6,1463.6,1456.3,7.3,7.3,False
 LOLTMNT02_461258,2026-08-29 08:07:39,LCK,1,T1,BNK FEARX,3,2,win,T1|BNK FEARX|BNK FEARX|T1|T1,1674.7,1651.2,1442.3,1465.7,-23.5,23.5,False
 LOLTMNT02_460274,2026-08-29 08:12:53,LCP,0,CTBC Flying Oyster,MVK Esports,3,1,win,CTBC Flying Oyster|CTBC Flying Oyster|MVK Esports|CTBC Flying Oyster,1561.3,1575.6,1486.6,1472.3,14.3,14.3,False
-13494-13494_game_1,2026-08-29 09:14:18,LPL,1,LGD Gaming,Top Esports,3,2,win,LGD Gaming|LGD Gaming|Top Esports|Top Esports|LGD Gaming,1557.1,1570.8,1573.5,1559.9,13.7,13.7,False
+13494-13494_game_1,2026-08-29 09:14:18,LPL,1,LGD Gaming,Top Esports,3,2,win,LGD Gaming|LGD Gaming|Top Esports|Top Esports|LGD Gaming,1556.6,1570.3,1573.5,1559.7,13.7,13.7,False
 LOLTMNT04_189070,2026-08-29 15:09:14,LEC,0,Karmine Corp,SK Gaming,2,0,win,Karmine Corp|Karmine Corp,1723.9,1731.6,1396.5,1388.7,7.8,7.8,False
 LOLTMNT01_451455,2026-08-29 16:10:53,CBLOL,0,LOUD,RED Canids,2,0,win,LOUD|LOUD,1578.5,1600.5,1494.7,1472.8,22.0,22.0,False
 LOLTMNT04_188103,2026-08-29 17:20:29,LEC,0,Natus Vincere,GiantX,2,1,win,Natus Vincere|GiantX|Natus Vincere,1515.1,1532.6,1546.2,1528.7,17.5,17.5,False
@@ -1346,7 +1346,7 @@ LOLTMNT01_450792,2026-08-29 20:06:06,LCS,0,Team Liquid,Shopify Rebellion,2,1,win
 LOLTMNT01_451553,2026-08-29 22:53:50,LCS,0,LYON,Cloud9,2,0,win,LYON|LYON,1682.5,1699.5,1530.9,1513.8,17.1,17.1,False
 LOLTMNT02_461410,2026-08-30 08:10:04,LCK,1,KT Rolster,Dplus Kia,3,0,win,KT Rolster|KT Rolster|KT Rolster,1547.6,1610.4,1738.8,1676.0,62.9,62.9,True
 LOLTMNT02_460401,2026-08-30 08:17:07,LCP,0,Team Secret Whales,CTBC Flying Oyster,3,0,win,Team Secret Whales|Team Secret Whales|Team Secret Whales,1695.3,1723.2,1575.6,1547.7,27.9,27.9,False
-13495-13495_game_1,2026-08-30 09:15:09,LPL,1,Team WE,JD Gaming,3,1,win,Team WE|Team WE|JD Gaming|Team WE,1530.8,1565.5,1593.2,1558.5,34.7,34.7,False
+13495-13495_game_1,2026-08-30 09:15:09,LPL,1,Team WE,JD Gaming,3,1,win,Team WE|Team WE|JD Gaming|Team WE,1519.9,1556.3,1593.9,1557.4,36.4,36.4,True
 LOLTMNT04_188117,2026-08-30 12:08:57,LEC,0,Team Vitality,Shifters,2,0,win,Team Vitality|Team Vitality,1546.6,1563.1,1386.8,1370.3,16.5,16.5,False
 LOLTMNT04_188127,2026-08-30 13:59:20,LEC,0,Movistar KOI,Team Heretics,2,0,win,Movistar KOI|Movistar KOI,1485.7,1499.7,1285.1,1271.1,13.9,13.9,False
 LOLTMNT04_188142,2026-08-30 15:49:15,LEC,0,GiantX,Fnatic,2,1,win,GiantX|Fnatic|GiantX,1528.7,1534.0,1456.3,1450.9,5.4,5.4,False
@@ -1357,70 +1357,70 @@ LOLTMNT01_451816,2026-08-30 21:57:05,LCS,0,Cloud9,Shopify Rebellion,2,1,win,Clou
 LOLTMNT02_461660,2026-09-01 08:11:13,LCK,1,Gen.G,KT Rolster,3,0,win,Gen.G|Gen.G|Gen.G,1751.9,1777.6,1610.4,1584.7,25.7,25.7,False
 LOLTMNT02_461735,2026-09-02 08:11:08,LCK,1,Hanwha Life Esports,T1,3,2,win,T1|T1|Hanwha Life Esports|Hanwha Life Esports|Hanwha Life Esports,1759.7,1759.6,1651.2,1651.4,-0.1,0.1,False
 LOLTMNT02_460749,2026-09-03 08:07:55,LCK,1,Dplus Kia,BNK FEARX,3,2,win,BNK FEARX|BNK FEARX|Dplus Kia|Dplus Kia|Dplus Kia,1676.0,1659.1,1465.7,1482.7,-16.9,16.9,False
-13497-13497_game_1,2026-09-03 09:18:59,LPL,1,Bilibili Gaming,Team WE,3,1,win,Bilibili Gaming|Bilibili Gaming|Team WE|Bilibili Gaming,1739.5,1740.7,1565.5,1564.3,1.2,1.2,False
+13497-13497_game_1,2026-09-03 09:18:59,LPL,1,Bilibili Gaming,Team WE,3,1,win,Bilibili Gaming|Bilibili Gaming|Team WE|Bilibili Gaming,1739.2,1739.3,1556.3,1556.1,0.1,0.1,False
 LOLTMNT02_460906,2026-09-04 08:07:52,LCK,1,Dplus Kia,KT Rolster,3,1,win,KT Rolster|Dplus Kia|Dplus Kia|Dplus Kia,1659.1,1677.7,1584.7,1566.0,18.7,18.7,False
-13496-13496_game_1,2026-09-04 09:12:53,LPL,1,Anyone's Legend,LGD Gaming,3,1,win,LGD Gaming|Anyone's Legend|Anyone's Legend|Anyone's Legend,1591.0,1617.8,1570.8,1544.0,26.7,26.7,False
+13496-13496_game_1,2026-09-04 09:12:53,LPL,1,Anyone's Legend,LGD Gaming,3,1,win,LGD Gaming|Anyone's Legend|Anyone's Legend|Anyone's Legend,1590.7,1617.4,1570.3,1543.6,26.7,26.7,False
 LOLTMNT01_454241,2026-09-04 09:27:28,PCS,0,SillySilly Gaming,Reignfall,3,0,win,SillySilly Gaming|SillySilly Gaming|SillySilly Gaming,1586.1,1618.5,1509.1,1476.6,32.4,32.4,False
 LOLTMNT01_454697,2026-09-05 05:18:51,LJL,1,New Meta,L Guide Gaming,3,0,win,New Meta|New Meta|New Meta,1638.9,1674.0,1585.6,1550.5,35.1,35.1,False
-13498-13498_game_1,2026-09-05 06:14:28,LPL,1,Invictus Gaming,Top Esports,3,2,win,Invictus Gaming|Top Esports|Invictus Gaming|Top Esports|Invictus Gaming,1519.4,1539.6,1559.9,1539.7,20.2,20.2,False
+13498-13498_game_1,2026-09-05 06:14:28,LPL,1,Invictus Gaming,Top Esports,3,2,win,Invictus Gaming|Top Esports|Invictus Gaming|Top Esports|Invictus Gaming,1520.6,1540.5,1559.7,1539.8,19.9,19.9,False
 LOLTMNT02_462135,2026-09-05 08:08:15,LCK,1,Gen.G,Hanwha Life Esports,3,1,win,Hanwha Life Esports|Gen.G|Gen.G|Gen.G,1777.6,1804.7,1759.6,1732.5,27.1,27.1,False
 LOLTMNT01_455778,2026-09-05 09:07:38,PCS,0,CTBC Flying Oyster Academy,SillySilly Gaming,3,2,win,CTBC Flying Oyster Academy|SillySilly Gaming|SillySilly Gaming|CTBC Flying Oyster Academy|CTBC Flying Oyster Academy,1599.2,1617.9,1618.5,1599.9,18.7,18.7,False
 LOLTMNT04_189299,2026-09-05 10:19:57,LEC,1,G2 Esports,Team Vitality,3,0,win,G2 Esports|G2 Esports|G2 Esports,1627.9,1661.7,1563.1,1529.3,33.8,33.8,False
-13499-13499_game_1,2026-09-05 11:23:05,LPL,1,Ninjas in Pyjamas,JD Gaming,3,0,win,Ninjas in Pyjamas|Ninjas in Pyjamas|Ninjas in Pyjamas,1608.8,1644.3,1558.5,1523.1,35.4,35.4,False
+13499-13499_game_1,2026-09-05 11:23:05,LPL,1,Ninjas in Pyjamas,JD Gaming,3,0,win,Ninjas in Pyjamas|Ninjas in Pyjamas|Ninjas in Pyjamas,1608.9,1644.2,1557.4,1522.1,35.3,35.3,False
 LOLTMNT04_189331,2026-09-05 13:24:12,LEC,1,Karmine Corp,GiantX,3,1,win,Karmine Corp|GiantX|Karmine Corp|Karmine Corp,1731.6,1731.9,1534.0,1533.8,0.2,0.2,False
 LOLTMNT01_455944,2026-09-05 16:12:38,CBLOL,1,paiN Gaming,Keyd Stars,3,1,win,Keyd Stars|paiN Gaming|paiN Gaming|paiN Gaming,1389.9,1434.8,1491.6,1446.8,44.9,44.9,True
 LOLTMNT01_456032,2026-09-05 20:11:18,LCS,0,Cloud9,Sentinels,2,0,win,Cloud9|Cloud9,1517.8,1549.1,1549.3,1518.0,31.3,31.3,False
 LOLTMNT01_456068,2026-09-05 22:03:57,LCS,0,Team Liquid,Dignitas,2,0,win,Team Liquid|Team Liquid,1654.1,1660.4,1283.5,1277.3,6.3,6.3,False
 LOLTMNT01_457144,2026-09-06 05:42:02,LJL,1,FENNEL,New Meta,3,2,win,FENNEL|New Meta|FENNEL|New Meta|FENNEL,1803.1,1793.3,1674.0,1683.7,-9.8,9.8,False
-13500-13500_game_1,2026-09-06 06:14:37,LPL,1,Invictus Gaming,Team WE,3,1,win,Invictus Gaming|Team WE|Invictus Gaming|Invictus Gaming,1539.6,1570.9,1564.3,1532.9,31.4,31.4,False
+13500-13500_game_1,2026-09-06 06:14:37,LPL,1,Invictus Gaming,Team WE,3,1,win,Invictus Gaming|Team WE|Invictus Gaming|Invictus Gaming,1540.5,1570.5,1556.1,1526.2,30.0,30.0,False
 LOLTMNT02_463036,2026-09-06 08:09:36,LCK,1,T1,Dplus Kia,3,1,win,T1|Dplus Kia|T1|T1,1651.4,1683.0,1677.7,1646.1,31.6,31.6,False
 LOLTMNT01_456184,2026-09-06 09:04:54,PCS,0,CTBC Flying Oyster Academy,Frank Esports,3,2,win,Frank Esports|CTBC Flying Oyster Academy|CTBC Flying Oyster Academy|Frank Esports|CTBC Flying Oyster Academy,1617.9,1634.5,1627.5,1610.9,16.5,16.5,False
-13501-13501_game_1,2026-09-06 10:03:04,LPL,1,LGD Gaming,Ninjas in Pyjamas,3,2,win,LGD Gaming|Ninjas in Pyjamas|LGD Gaming|Ninjas in Pyjamas|LGD Gaming,1544.0,1574.8,1644.3,1613.5,30.8,30.8,True
+13501-13501_game_1,2026-09-06 10:03:04,LPL,1,LGD Gaming,Ninjas in Pyjamas,3,2,win,LGD Gaming|Ninjas in Pyjamas|LGD Gaming|Ninjas in Pyjamas|LGD Gaming,1543.6,1574.5,1644.2,1613.3,30.9,30.9,True
 LOLTMNT04_188363,2026-09-06 15:17:22,LEC,1,G2 Esports,Karmine Corp,3,1,win,G2 Esports|G2 Esports|Karmine Corp|G2 Esports,1661.7,1697.5,1731.9,1696.0,35.9,35.9,False
 LOLTMNT01_456330,2026-09-06 16:11:28,CBLOL,1,FURIA,RED Canids,3,0,win,FURIA|FURIA|FURIA,1585.4,1614.0,1472.8,1444.1,28.6,28.6,False
 LOLTMNT01_456410,2026-09-06 20:07:35,LCS,0,FlyQuest,Shopify Rebellion,2,0,win,FlyQuest|FlyQuest,1487.8,1511.4,1424.9,1401.3,23.6,23.6,False
 LOLTMNT01_456445,2026-09-06 21:51:40,LCS,0,LYON,Disguised,2,0,win,LYON|LYON,1726.7,1732.6,1342.4,1336.6,5.8,5.8,False
-13502-13502_game_1,2026-09-07 09:12:41,LPL,1,Bilibili Gaming,Anyone's Legend,3,0,win,Bilibili Gaming|Bilibili Gaming|Bilibili Gaming,1740.7,1768.2,1617.8,1590.2,27.6,27.6,False
-13503-13503_game_1,2026-09-08 09:15:46,LPL,1,Invictus Gaming,LGD Gaming,3,0,win,Invictus Gaming|Invictus Gaming|Invictus Gaming,1570.9,1612.6,1574.8,1533.1,41.7,41.7,False
-LOLTMNT01_458505,2026-09-11 09:06:28,VCS,0,SN CyberCore Esports,1TAP Dino,2,1,win,SN CyberCore Esports|1TAP Dino|SN CyberCore Esports,1424.1,1447.9,1509.2,1485.4,23.8,23.8,True
-LOLTMNT01_459547,2026-09-11 11:41:02,VCS,0,9Gaming Esports,Saigon Warriors,2,0,win,9Gaming Esports|9Gaming Esports,1391.4,1441.3,1695.7,1645.8,49.9,49.9,True
+13502-13502_game_1,2026-09-07 09:12:41,LPL,1,Bilibili Gaming,Anyone's Legend,3,0,win,Bilibili Gaming|Bilibili Gaming|Bilibili Gaming,1739.3,1767.0,1617.4,1589.7,27.7,27.7,False
+13503-13503_game_1,2026-09-08 09:15:46,LPL,1,Invictus Gaming,LGD Gaming,3,0,win,Invictus Gaming|Invictus Gaming|Invictus Gaming,1570.5,1612.3,1574.5,1532.8,41.7,41.7,False
+LOLTMNT01_458505,2026-09-11 09:06:28,VCS,0,SN CyberCore Esports,1TAP Dino,2,1,win,SN CyberCore Esports|1TAP Dino|SN CyberCore Esports,1424.1,1446.5,1496.8,1474.4,22.4,22.4,True
+LOLTMNT01_459547,2026-09-11 11:41:02,VCS,0,9Gaming Esports,Saigon Warriors,2,0,win,9Gaming Esports|9Gaming Esports,1391.4,1441.2,1694.3,1644.5,49.8,49.8,True
 LOLTMNT04_189689,2026-09-11 15:10:09,LEC,1,Natus Vincere,GiantX,3,2,win,Natus Vincere|GiantX|Natus Vincere|GiantX|Natus Vincere,1532.6,1545.7,1533.8,1520.8,13.1,13.1,False
 LOLTMNT02_463339,2026-09-12 05:21:16,LCK,1,Hanwha Life Esports,T1,3,1,win,Hanwha Life Esports|Hanwha Life Esports|T1|Hanwha Life Esports,1732.5,1750.4,1683.0,1665.1,17.9,17.9,False
-13504-13504_game_1,2026-09-12 08:58:05,LPL,1,Anyone's Legend,Invictus Gaming,3,2,win,Invictus Gaming|Anyone's Legend|Anyone's Legend|Invictus Gaming|Anyone's Legend,1590.2,1609.1,1612.6,1593.8,18.9,18.9,False
-LOLTMNT01_459891,2026-09-12 09:06:46,VCS,0,MVK Esports Academy,9Gaming Esports,2,0,win,MVK Esports Academy|MVK Esports Academy,1536.9,1557.9,1441.3,1420.2,21.1,21.1,False
-LOLTMNT01_459916,2026-09-12 10:55:41,VCS,0,Saigon Warriors,SN CyberCore Esports,2,0,win,Saigon Warriors|Saigon Warriors,1645.8,1659.9,1447.9,1433.8,14.1,14.1,False
+13504-13504_game_1,2026-09-12 08:58:05,LPL,1,Anyone's Legend,Invictus Gaming,3,2,win,Invictus Gaming|Anyone's Legend|Anyone's Legend|Invictus Gaming|Anyone's Legend,1589.7,1608.6,1612.3,1593.4,18.9,18.9,False
+LOLTMNT01_459891,2026-09-12 09:06:46,VCS,0,MVK Esports Academy,9Gaming Esports,2,0,win,MVK Esports Academy|MVK Esports Academy,1536.9,1557.9,1441.2,1420.1,21.1,21.1,False
+LOLTMNT01_459916,2026-09-12 10:55:41,VCS,0,Saigon Warriors,SN CyberCore Esports,2,0,win,Saigon Warriors|Saigon Warriors,1644.5,1658.6,1446.5,1432.4,14.1,14.1,False
 LOLTMNT04_189780,2026-09-12 15:12:08,LEC,1,Movistar KOI,Team Vitality,3,2,win,Movistar KOI|Team Vitality|Team Vitality|Movistar KOI|Movistar KOI,1499.7,1520.2,1529.3,1508.8,20.6,20.6,False
 LOLTMNT01_461062,2026-09-12 16:11:02,CBLOL,1,LØS,FURIA,3,1,win,LØS|LØS|FURIA|LØS,1633.6,1655.9,1614.0,1591.7,22.4,22.4,False
 LOLTMNT01_460175,2026-09-12 20:11:17,LCS,1,Cloud9,Shopify Rebellion,3,0,win,Cloud9|Cloud9|Cloud9,1549.1,1574.2,1401.3,1376.2,25.1,25.1,False
 LOLTMNT02_463372,2026-09-13 05:30:03,LCK,1,Gen.G,Hanwha Life Esports,3,1,win,Hanwha Life Esports|Gen.G|Gen.G|Gen.G,1804.7,1826.3,1750.4,1728.8,21.6,21.6,False
-13505-13505_game_1,2026-09-13 09:06:27,LPL,1,Anyone's Legend,Bilibili Gaming,3,1,win,Anyone's Legend|Anyone's Legend|Bilibili Gaming|Anyone's Legend,1609.1,1657.8,1768.2,1719.5,48.7,48.7,True
-LOLTMNT01_460334,2026-09-13 09:08:44,VCS,0,Saigon Warriors,1TAP Dino,2,0,win,Saigon Warriors|Saigon Warriors,1659.9,1675.4,1485.4,1469.9,15.6,15.6,False
-LOLTMNT01_461308,2026-09-13 10:56:43,VCS,0,SN CyberCore Esports,MVK Esports Academy,2,0,win,SN CyberCore Esports|SN CyberCore Esports,1433.8,1472.5,1557.9,1519.2,38.7,38.7,True
+13505-13505_game_1,2026-09-13 09:06:27,LPL,1,Anyone's Legend,Bilibili Gaming,3,1,win,Anyone's Legend|Anyone's Legend|Bilibili Gaming|Anyone's Legend,1608.6,1657.2,1767.0,1718.4,48.6,48.6,True
+LOLTMNT01_460334,2026-09-13 09:08:44,VCS,0,Saigon Warriors,1TAP Dino,2,0,win,Saigon Warriors|Saigon Warriors,1658.6,1673.5,1474.4,1459.5,14.9,14.9,False
+LOLTMNT01_461308,2026-09-13 10:56:43,VCS,0,SN CyberCore Esports,MVK Esports Academy,2,0,win,SN CyberCore Esports|SN CyberCore Esports,1432.4,1471.2,1557.9,1519.1,38.8,38.8,True
 LOLTMNT01_461415,2026-09-13 16:11:32,CBLOL,1,LOUD,paiN Gaming,3,1,win,paiN Gaming|LOUD|LOUD|LOUD,1600.5,1606.5,1434.8,1428.8,6.0,6.0,False
 LOLTMNT01_460524,2026-09-13 20:13:01,LCS,1,FlyQuest,Sentinels,3,0,win,FlyQuest|FlyQuest|FlyQuest,1511.4,1553.4,1518.0,1476.0,42.0,42.0,False
-13506-13506_game_1,2026-09-17 09:11:42,WLDs,0,Top Esports,Invictus Gaming,3,1,win,Invictus Gaming|Top Esports|Top Esports|Top Esports,1539.7,1577.6,1593.8,1555.9,37.9,37.9,False
-13507-13507_game_1,2026-09-18 09:12:27,WLDs,0,JD Gaming,Team WE,3,1,win,Team WE|JD Gaming|JD Gaming|JD Gaming,1523.1,1554.4,1532.9,1501.6,31.3,31.3,False
+13506-13506_game_1,2026-09-17 09:11:42,WLDs,0,Top Esports,Invictus Gaming,3,1,win,Invictus Gaming|Top Esports|Top Esports|Top Esports,1539.8,1577.7,1593.4,1555.5,37.8,37.8,False
+13507-13507_game_1,2026-09-18 09:12:27,WLDs,0,JD Gaming,Team WE,3,1,win,Team WE|JD Gaming|JD Gaming|JD Gaming,1522.1,1552.5,1526.2,1495.8,30.4,30.4,False
 LOLTMNT04_191039,2026-09-18 15:17:45,LEC,1,Movistar KOI,Natus Vincere,3,1,win,Natus Vincere|Movistar KOI|Movistar KOI|Movistar KOI,1520.2,1553.9,1545.7,1512.0,33.6,33.6,False
 LOLTMNT01_463102,2026-09-18 20:11:02,LCS,1,Shopify Rebellion,Sentinels,3,2,win,Sentinels|Sentinels|Shopify Rebellion|Shopify Rebellion|Shopify Rebellion,1376.2,1413.0,1476.0,1439.2,36.8,36.8,True
-LOLTMNT01_463215,2026-09-19 09:07:51,VCS,0,MVK Esports Academy,1TAP Dino,2,1,win,MVK Esports Academy|1TAP Dino|MVK Esports Academy,1519.2,1527.3,1469.9,1461.9,8.0,8.0,False
-13508-13508_game_1,2026-09-19 09:12:38,WLDs,0,Invictus Gaming,JD Gaming,3,1,win,Invictus Gaming|Invictus Gaming|JD Gaming|Invictus Gaming,1555.9,1580.9,1554.4,1529.3,25.1,25.1,False
-LOLTMNT01_462306,2026-09-19 12:12:30,VCS,0,SN CyberCore Esports,9Gaming Esports,2,1,win,SN CyberCore Esports|9Gaming Esports|SN CyberCore Esports,1472.5,1480.2,1420.2,1412.5,7.7,7.7,False
+LOLTMNT01_463215,2026-09-19 09:07:51,VCS,0,MVK Esports Academy,1TAP Dino,2,1,win,MVK Esports Academy|1TAP Dino|MVK Esports Academy,1519.1,1526.0,1459.5,1452.6,6.8,6.8,False
+13508-13508_game_1,2026-09-19 09:12:38,WLDs,0,Invictus Gaming,JD Gaming,3,1,win,Invictus Gaming|Invictus Gaming|JD Gaming|Invictus Gaming,1555.5,1580.4,1552.5,1527.7,24.8,24.8,False
+LOLTMNT01_462306,2026-09-19 12:12:30,VCS,0,SN CyberCore Esports,9Gaming Esports,2,1,win,SN CyberCore Esports|9Gaming Esports|SN CyberCore Esports,1471.2,1479.0,1420.1,1412.3,7.8,7.8,False
 LOLTMNT04_190156,2026-09-19 15:14:52,LEC,1,Movistar KOI,Karmine Corp,3,0,win,Movistar KOI|Movistar KOI|Movistar KOI,1553.9,1611.5,1696.0,1638.3,57.7,57.7,True
 LOLTMNT01_462416,2026-09-19 16:10:28,CBLOL,1,RED Canids,Keyd Stars,3,0,win,RED Canids|RED Canids|RED Canids,1444.1,1485.7,1446.8,1405.2,41.6,41.6,False
 LOLTMNT01_462473,2026-09-19 20:09:29,LCS,1,Cloud9,LYON,3,1,win,Cloud9|LYON|Cloud9|Cloud9,1574.2,1625.0,1732.6,1681.8,50.8,50.8,True
-LOLTMNT01_462529,2026-09-20 09:06:43,VCS,0,Saigon Warriors,MVK Esports Academy,2,0,win,Saigon Warriors|Saigon Warriors,1675.4,1692.7,1527.3,1510.0,17.3,17.3,False
-LOLTMNT01_463523,2026-09-20 11:00:24,VCS,0,9Gaming Esports,1TAP Dino,2,0,win,9Gaming Esports|9Gaming Esports,1412.5,1445.3,1461.9,1429.1,32.8,32.8,False
+LOLTMNT01_462529,2026-09-20 09:06:43,VCS,0,Saigon Warriors,MVK Esports Academy,2,0,win,Saigon Warriors|Saigon Warriors,1673.5,1690.8,1526.0,1508.6,17.3,17.3,False
+LOLTMNT01_463523,2026-09-20 11:00:24,VCS,0,9Gaming Esports,1TAP Dino,2,0,win,9Gaming Esports|9Gaming Esports,1412.3,1444.3,1452.6,1420.6,32.0,32.0,False
 LOLTMNT04_190197,2026-09-20 15:13:50,LEC,1,G2 Esports,Movistar KOI,3,0,win,G2 Esports|G2 Esports|G2 Esports,1697.5,1729.0,1611.5,1580.1,31.5,31.5,False
 LOLTMNT01_463569,2026-09-20 16:11:24,CBLOL,1,RED Canids,paiN Gaming,3,1,win,paiN Gaming|RED Canids|RED Canids|RED Canids,1485.7,1506.9,1428.8,1407.6,21.2,21.2,False
 LOLTMNT01_462691,2026-09-20 20:10:45,LCS,1,Team Liquid,FlyQuest,3,0,win,Team Liquid|Team Liquid|Team Liquid,1660.4,1689.6,1553.4,1524.2,29.2,29.2,False
-LOLTMNT02_469437,2026-09-24 09:04:44,VCS,1,Saigon Warriors,9Gaming Esports,2,1,win,9Gaming Esports|Saigon Warriors|Saigon Warriors,1692.7,1682.6,1445.3,1455.4,-10.2,10.2,False
-LOLTMNT02_468451,2026-09-24 11:42:21,VCS,1,MVK Esports Academy,SN CyberCore Esports,2,1,win,MVK Esports Academy|SN CyberCore Esports|MVK Esports Academy,1510.0,1520.3,1480.2,1469.9,10.3,10.3,False
-LOLTMNT02_468588,2026-09-25 09:06:09,VCS,1,Saigon Warriors,MVK Esports Academy,3,1,win,MVK Esports Academy|Saigon Warriors|Saigon Warriors|Saigon Warriors,1682.6,1689.0,1520.3,1513.9,6.4,6.4,False
+LOLTMNT02_469437,2026-09-24 09:04:44,VCS,1,Saigon Warriors,9Gaming Esports,2,1,win,9Gaming Esports|Saigon Warriors|Saigon Warriors,1690.8,1680.8,1444.3,1454.4,-10.1,10.1,False
+LOLTMNT02_468451,2026-09-24 11:42:21,VCS,1,MVK Esports Academy,SN CyberCore Esports,2,1,win,MVK Esports Academy|SN CyberCore Esports|MVK Esports Academy,1508.6,1519.0,1479.0,1468.7,10.3,10.3,False
+LOLTMNT02_468588,2026-09-25 09:06:09,VCS,1,Saigon Warriors,MVK Esports Academy,3,1,win,MVK Esports Academy|Saigon Warriors|Saigon Warriors|Saigon Warriors,1680.8,1687.2,1519.0,1512.5,6.5,6.5,False
 LOLTMNT01_466550,2026-09-25 20:12:28,LCS,1,Shopify Rebellion,FlyQuest,3,2,win,FlyQuest|Shopify Rebellion|FlyQuest|Shopify Rebellion|Shopify Rebellion,1413.0,1449.8,1524.2,1487.4,36.8,36.8,True
-LOLTMNT02_469852,2026-09-26 09:10:00,VCS,1,SN CyberCore Esports,9Gaming Esports,3,0,win,SN CyberCore Esports|SN CyberCore Esports|SN CyberCore Esports,1469.9,1509.4,1455.4,1415.9,39.6,39.6,False
+LOLTMNT02_469852,2026-09-26 09:10:00,VCS,1,SN CyberCore Esports,9Gaming Esports,3,0,win,SN CyberCore Esports|SN CyberCore Esports|SN CyberCore Esports,1468.7,1508.3,1454.4,1414.8,39.6,39.6,False
 LOLTMNT01_466723,2026-09-26 16:09:42,CBLOL,1,FURIA,RED Canids,3,2,win,FURIA|RED Canids|RED Canids|FURIA|FURIA,1591.7,1591.7,1506.9,1506.9,0.0,0.0,False
 LOLTMNT01_468449,2026-09-26 20:08:39,LCS,1,LYON,Shopify Rebellion,3,1,win,LYON|LYON|Shopify Rebellion|LYON,1681.8,1676.5,1449.8,1455.1,-5.3,5.3,False
-LOLTMNT02_471011,2026-09-27 09:06:49,VCS,1,MVK Esports Academy,SN CyberCore Esports,3,0,win,MVK Esports Academy|MVK Esports Academy|MVK Esports Academy,1513.9,1554.6,1509.4,1468.7,40.7,40.7,False
+LOLTMNT02_471011,2026-09-27 09:06:49,VCS,1,MVK Esports Academy,SN CyberCore Esports,3,0,win,MVK Esports Academy|MVK Esports Academy|MVK Esports Academy,1512.5,1553.2,1508.3,1467.5,40.8,40.8,False
 LOLTMNT01_466868,2026-09-27 16:09:43,CBLOL,1,LØS,LOUD,3,2,win,LØS|LØS|LOUD|LOUD|LØS,1655.9,1657.8,1606.5,1604.6,1.9,1.9,False
 LOLTMNT01_468532,2026-09-27 20:11:37,LCS,1,Team Liquid,Cloud9,3,1,win,Team Liquid|Team Liquid|Cloud9|Team Liquid,1689.6,1705.3,1625.0,1609.2,15.7,15.7,False
 LOLTMNT01_466956,2026-09-28 21:04:54,CBLOL,0,KaBuM! Ilha das Lendas,Golden Lions,2,0,win,KaBuM! Ilha das Lendas|KaBuM! Ilha das Lendas,1500.0,1528.7,1500.0,1471.3,28.7,28.7,False
@@ -1439,7 +1439,7 @@ LOLTMNT01_472146,2026-10-08 21:07:18,LCS,0,Maryville University,Cupid Esports,3,
 LOLTMNT01_472333,2026-10-09 23:15:56,LCS,0,Disguised,Fuego,3,0,win,Disguised|Disguised|Disguised,1337.4,1392.8,1458.7,1403.4,55.4,55.4,True
 LOLTMNT01_471352,2026-10-10 17:09:35,CBLOL,1,LØS,FURIA,3,2,win,LØS|FURIA|LØS|FURIA|LØS,1710.2,1709.5,1634.5,1635.2,-0.7,0.7,False
 LOLTMNT01_471371,2026-10-10 21:06:05,LCS,0,Disguised,Cupid Esports,3,0,win,Disguised|Disguised|Disguised,1392.8,1446.4,1498.3,1444.7,53.6,53.6,True
-LOLTMNT02_477870,2026-10-11 10:21:22,VCS,1,MVK Esports Academy,Saigon Warriors,3,0,win,MVK Esports Academy|MVK Esports Academy|MVK Esports Academy,1554.6,1611.4,1689.0,1632.1,56.8,56.8,True
+LOLTMNT02_477870,2026-10-11 10:21:22,VCS,1,MVK Esports Academy,Saigon Warriors,3,0,win,MVK Esports Academy|MVK Esports Academy|MVK Esports Academy,1553.2,1610.0,1687.2,1630.4,56.8,56.8,True
 LOLTMNT01_471483,2026-10-12 21:04:03,CBLOL,0,LØS,KaBuM! Ilha das Lendas,3,1,win,LØS|LØS|KaBuM! Ilha das Lendas|LØS,1709.5,1710.6,1534.1,1533.1,1.0,1.0,False
 LOLTMNT01_472485,2026-10-12 23:06:06,LCS,0,Disguised,Maryville University,3,0,win,Disguised|Disguised|Disguised,1446.4,1502.0,1569.8,1514.1,55.6,55.6,True
 LOLTMNT02_479621,2026-10-15 18:16:33,WLDs,0,Karmine Corp,Cloud9,3,2,win,Cloud9|Karmine Corp|Cloud9|Karmine Corp|Karmine Corp,1638.3,1646.6,1589.5,1581.2,8.3,8.3,False
@@ -1448,48 +1448,48 @@ LOLTMNT02_479982,2026-10-16 18:11:36,WLDs,0,Karmine Corp,MVK Esports,3,0,win,Kar
 LOLTMNT02_480078,2026-10-16 20:53:42,WLDs,0,FURIA,Cloud9,3,1,win,Cloud9|FURIA|FURIA|FURIA,1575.3,1606.0,1581.2,1550.5,30.7,30.7,False
 LOLTMNT02_481268,2026-10-17 18:14:21,WLDs,0,MVK Esports,FURIA,3,1,win,MVK Esports|MVK Esports|FURIA|MVK Esports,1503.8,1544.4,1606.0,1565.4,40.6,40.6,True
 LOLTMNT02_480507,2026-10-18 18:10:00,WLDs,0,Karmine Corp,MVK Esports,3,0,win,Karmine Corp|Karmine Corp|Karmine Corp,1675.1,1701.9,1544.4,1517.6,26.8,26.8,False
-LOLTMNT02_482269,2026-10-23 17:21:18,WLDs,0,Gen.G,Invictus Gaming,1,0,win,Gen.G,1826.3,1832.2,1580.9,1575.0,5.9,5.9,False
-LOLTMNT02_483314,2026-10-23 18:23:03,WLDs,0,Hanwha Life Esports,Top Esports,1,0,win,Hanwha Life Esports,1728.8,1737.7,1577.6,1568.7,8.9,8.9,False
-LOLTMNT02_483342,2026-10-23 19:12:48,WLDs,0,Movistar KOI,Bilibili Gaming,1,0,win,Movistar KOI,1580.1,1600.8,1719.5,1698.8,20.7,20.7,True
-LOLTMNT02_482292,2026-10-23 20:16:06,WLDs,0,Karmine Corp,Anyone's Legend,1,0,win,Karmine Corp,1701.9,1715.0,1657.8,1644.7,13.1,13.1,False
+LOLTMNT02_482269,2026-10-23 17:21:18,WLDs,0,Gen.G,Invictus Gaming,1,0,win,Gen.G,1826.3,1832.2,1580.4,1574.5,5.9,5.9,False
+LOLTMNT02_483314,2026-10-23 18:23:03,WLDs,0,Hanwha Life Esports,Top Esports,1,0,win,Hanwha Life Esports,1728.8,1737.7,1577.7,1568.8,8.9,8.9,False
+LOLTMNT02_483342,2026-10-23 19:12:48,WLDs,0,Movistar KOI,Bilibili Gaming,1,0,win,Movistar KOI,1580.1,1600.8,1718.4,1697.7,20.7,20.7,True
+LOLTMNT02_482292,2026-10-23 20:16:06,WLDs,0,Karmine Corp,Anyone's Legend,1,0,win,Karmine Corp,1701.9,1715.0,1657.2,1644.2,13.1,13.1,False
 LOLTMNT02_482304,2026-10-23 21:16:28,WLDs,0,Dplus Kia,G2 Esports,1,0,win,Dplus Kia,1646.1,1664.6,1729.0,1710.5,18.5,18.5,True
 LOLTMNT02_482313,2026-10-23 22:17:20,WLDs,0,CTBC Flying Oyster,Team Liquid,1,0,win,CTBC Flying Oyster,1547.7,1569.9,1729.2,1707.1,22.2,22.2,True
 LOLTMNT02_482325,2026-10-23 23:21:10,WLDs,0,T1,LØS,1,0,win,T1,1665.1,1682.0,1710.6,1693.6,17.0,17.0,False
 LOLTMNT02_482335,2026-10-24 00:11:57,WLDs,0,LYON,Team Secret Whales,1,0,win,LYON,1672.3,1689.5,1723.2,1706.0,17.2,17.2,False
-LOLTMNT02_482539,2026-10-24 17:11:10,WLDs,0,Top Esports,Anyone's Legend,1,0,win,Top Esports,1568.7,1587.0,1644.7,1626.5,18.2,18.2,True
-LOLTMNT02_482559,2026-10-24 18:08:21,WLDs,0,Movistar KOI,CTBC Flying Oyster,1,0,win,Movistar KOI,1600.8,1614.5,1569.9,1556.2,13.7,13.7,False
+LOLTMNT02_482539,2026-10-24 17:11:10,WLDs,0,Top Esports,Anyone's Legend,1,0,win,Top Esports,1568.8,1587.0,1644.2,1626.0,18.2,18.2,True
+LOLTMNT02_482559,2026-10-24 18:08:21,WLDs,0,Movistar KOI,CTBC Flying Oyster,1,0,win,Movistar KOI,1600.8,1614.4,1569.9,1556.2,13.7,13.7,False
 LOLTMNT02_482570,2026-10-24 19:07:24,WLDs,0,G2 Esports,LØS,1,0,win,G2 Esports,1710.5,1724.8,1693.6,1679.3,14.3,14.3,False
 LOLTMNT02_483571,2026-10-24 20:12:44,WLDs,0,LYON,Karmine Corp,1,0,win,LYON,1689.5,1705.6,1715.0,1698.9,16.1,16.1,False
-LOLTMNT02_482587,2026-10-24 21:18:13,WLDs,0,Invictus Gaming,Team Secret Whales,1,0,win,Invictus Gaming,1575.0,1595.4,1706.0,1685.6,20.4,20.4,True
+LOLTMNT02_482587,2026-10-24 21:18:13,WLDs,0,Invictus Gaming,Team Secret Whales,1,0,win,Invictus Gaming,1574.5,1594.9,1706.0,1685.6,20.4,20.4,True
 LOLTMNT02_482599,2026-10-24 22:24:48,WLDs,0,Gen.G,Hanwha Life Esports,1,0,win,Gen.G,1832.2,1843.2,1737.7,1726.6,11.0,11.0,False
 LOLTMNT02_482606,2026-10-24 23:19:46,WLDs,0,Dplus Kia,T1,1,0,win,Dplus Kia,1664.6,1680.4,1682.0,1666.3,15.7,15.7,False
-LOLTMNT02_482620,2026-10-25 00:34:10,WLDs,0,Bilibili Gaming,Team Liquid,1,0,win,Bilibili Gaming,1698.8,1714.1,1707.1,1691.7,15.4,15.4,False
-LOLTMNT02_483687,2026-10-25 17:19:41,WLDs,0,Invictus Gaming,Hanwha Life Esports,1,0,win,Invictus Gaming,1595.4,1615.9,1726.6,1706.2,20.4,20.4,True
-LOLTMNT02_482761,2026-10-25 18:11:29,WLDs,0,Top Esports,G2 Esports,1,0,win,Top Esports,1587.0,1607.6,1724.8,1704.1,20.7,20.7,True
-LOLTMNT02_483708,2026-10-25 19:11:11,WLDs,0,Dplus Kia,Movistar KOI,2,0,win,Dplus Kia|Dplus Kia,1680.4,1703.8,1614.5,1591.1,23.4,23.4,False
+LOLTMNT02_482620,2026-10-25 00:34:10,WLDs,0,Bilibili Gaming,Team Liquid,1,0,win,Bilibili Gaming,1697.7,1713.1,1707.1,1691.6,15.4,15.4,False
+LOLTMNT02_483687,2026-10-25 17:19:41,WLDs,0,Invictus Gaming,Hanwha Life Esports,1,0,win,Invictus Gaming,1594.9,1615.4,1726.6,1706.2,20.4,20.4,True
+LOLTMNT02_482761,2026-10-25 18:11:29,WLDs,0,Top Esports,G2 Esports,1,0,win,Top Esports,1587.0,1607.7,1724.8,1704.1,20.7,20.7,True
+LOLTMNT02_483708,2026-10-25 19:11:11,WLDs,0,Dplus Kia,Movistar KOI,2,0,win,Dplus Kia|Dplus Kia,1680.4,1703.7,1614.4,1591.1,23.4,23.4,False
 LOLTMNT02_482793,2026-10-25 20:59:32,WLDs,0,Gen.G,LYON,2,1,win,LYON|Gen.G|Gen.G,1843.2,1843.6,1705.6,1705.2,0.4,0.4,False
 LOLTMNT02_483824,2026-10-26 17:12:02,WLDs,0,T1,CTBC Flying Oyster,1,0,win,T1,1666.3,1676.7,1556.2,1545.8,10.4,10.4,False
-LOLTMNT02_483840,2026-10-26 18:03:09,WLDs,0,Bilibili Gaming,Karmine Corp,1,0,win,Bilibili Gaming,1714.1,1728.5,1698.9,1684.5,14.3,14.3,False
+LOLTMNT02_483840,2026-10-26 18:03:09,WLDs,0,Bilibili Gaming,Karmine Corp,1,0,win,Bilibili Gaming,1713.1,1727.5,1698.9,1684.5,14.4,14.4,False
 LOLTMNT02_483861,2026-10-26 19:03:14,WLDs,0,LØS,Team Secret Whales,2,0,win,LØS|LØS,1679.3,1708.6,1685.6,1656.4,29.2,29.2,False
-LOLTMNT02_482911,2026-10-26 21:01:27,WLDs,0,Team Liquid,Anyone's Legend,2,0,win,Team Liquid|Team Liquid,1691.7,1715.1,1626.5,1603.0,23.4,23.4,False
+LOLTMNT02_482911,2026-10-26 21:01:27,WLDs,0,Team Liquid,Anyone's Legend,2,0,win,Team Liquid|Team Liquid,1691.6,1715.0,1626.0,1602.6,23.4,23.4,False
 LOLTMNT02_486159,2026-10-28 20:11:53,WLDs,0,T1,Movistar KOI,2,0,win,T1|T1,1676.7,1698.5,1591.1,1569.2,21.8,21.8,False
-LOLTMNT02_486183,2026-10-28 22:02:34,WLDs,0,Invictus Gaming,LYON,2,1,win,Invictus Gaming|LYON|Invictus Gaming,1615.9,1640.1,1705.2,1680.9,24.3,24.3,True
-LOLTMNT02_486299,2026-10-29 20:12:00,WLDs,0,Karmine Corp,CTBC Flying Oyster,2,0,win,Karmine Corp|Karmine Corp,1684.5,1702.5,1545.8,1527.9,17.9,17.9,False
-LOLTMNT02_486325,2026-10-29 22:38:25,WLDs,0,Top Esports,Bilibili Gaming,2,1,win,Bilibili Gaming|Top Esports|Top Esports,1607.6,1637.6,1728.5,1698.5,30.0,30.0,True
-LOLTMNT02_485366,2026-10-30 20:11:44,WLDs,0,LØS,Team Liquid,2,1,win,LØS|Team Liquid|LØS,1708.6,1723.2,1715.1,1700.5,14.6,14.6,False
+LOLTMNT02_486183,2026-10-28 22:02:34,WLDs,0,Invictus Gaming,LYON,2,1,win,Invictus Gaming|LYON|Invictus Gaming,1615.4,1639.7,1705.2,1680.9,24.3,24.3,True
+LOLTMNT02_486299,2026-10-29 20:12:00,WLDs,0,Karmine Corp,CTBC Flying Oyster,2,0,win,Karmine Corp|Karmine Corp,1684.5,1702.4,1545.8,1527.9,18.0,18.0,False
+LOLTMNT02_486325,2026-10-29 22:38:25,WLDs,0,Top Esports,Bilibili Gaming,2,1,win,Bilibili Gaming|Top Esports|Top Esports,1607.7,1637.5,1727.5,1697.6,29.8,29.8,True
+LOLTMNT02_485366,2026-10-30 20:11:44,WLDs,0,LØS,Team Liquid,2,1,win,LØS|Team Liquid|LØS,1708.6,1723.1,1715.0,1700.5,14.6,14.6,False
 LOLTMNT02_486479,2026-10-30 23:14:17,WLDs,0,Hanwha Life Esports,G2 Esports,2,0,win,Hanwha Life Esports|Hanwha Life Esports,1706.2,1734.8,1704.1,1675.6,28.5,28.5,False
-LOLTMNT02_486541,2026-10-31 17:09:59,WLDs,0,Karmine Corp,Movistar KOI,2,0,win,Karmine Corp|Karmine Corp,1702.5,1720.8,1569.2,1550.9,18.3,18.3,False
-LOLTMNT02_485482,2026-10-31 18:59:46,WLDs,0,LYON,LØS,2,1,win,LØS|LYON|LYON,1680.9,1702.1,1723.2,1702.0,21.1,21.1,False
-LOLTMNT02_486564,2026-10-31 22:02:48,WLDs,0,Bilibili Gaming,Hanwha Life Esports,2,0,win,Bilibili Gaming|Bilibili Gaming,1698.5,1730.2,1734.8,1703.1,31.7,31.7,False
-LOLTMNT02_485703,2026-11-03 22:14:54,WLDs,0,Invictus Gaming,Top Esports,3,1,win,Invictus Gaming|Top Esports|Invictus Gaming|Invictus Gaming,1640.1,1667.4,1637.6,1610.3,27.2,27.2,False
-LOLTMNT02_488030,2026-11-04 22:13:57,WLDs,0,Gen.G,LYON,3,0,win,Gen.G|Gen.G|Gen.G,1843.6,1869.3,1702.1,1676.4,25.7,25.7,False
-LOLTMNT02_487095,2026-11-05 22:13:02,WLDs,0,Bilibili Gaming,Dplus Kia,3,0,win,Bilibili Gaming|Bilibili Gaming|Bilibili Gaming,1730.2,1768.4,1703.8,1665.6,38.2,38.2,False
-LOLTMNT02_488135,2026-11-06 22:13:16,WLDs,0,T1,Karmine Corp,3,1,win,T1|T1|Karmine Corp|T1,1698.5,1727.2,1720.8,1692.2,28.6,28.6,False
-LOLTMNT02_487213,2026-11-07 22:14:27,WLDs,0,Gen.G,Invictus Gaming,3,0,win,Gen.G|Gen.G|Gen.G,1869.3,1889.5,1667.4,1647.2,20.2,20.2,False
-LOLTMNT02_488293,2026-11-08 22:14:09,WLDs,0,Bilibili Gaming,T1,3,1,win,Bilibili Gaming|T1|Bilibili Gaming|Bilibili Gaming,1768.4,1789.8,1727.2,1705.7,21.4,21.4,False
+LOLTMNT02_486541,2026-10-31 17:09:59,WLDs,0,Karmine Corp,Movistar KOI,2,0,win,Karmine Corp|Karmine Corp,1702.4,1720.8,1569.2,1550.9,18.3,18.3,False
+LOLTMNT02_485482,2026-10-31 18:59:46,WLDs,0,LYON,LØS,2,1,win,LØS|LYON|LYON,1680.9,1702.0,1723.1,1702.0,21.2,21.2,False
+LOLTMNT02_486564,2026-10-31 22:02:48,WLDs,0,Bilibili Gaming,Hanwha Life Esports,2,0,win,Bilibili Gaming|Bilibili Gaming,1697.6,1729.4,1734.8,1703.0,31.8,31.8,False
+LOLTMNT02_485703,2026-11-03 22:14:54,WLDs,0,Invictus Gaming,Top Esports,3,1,win,Invictus Gaming|Top Esports|Invictus Gaming|Invictus Gaming,1639.7,1667.0,1637.5,1610.2,27.3,27.3,False
+LOLTMNT02_488030,2026-11-04 22:13:57,WLDs,0,Gen.G,LYON,3,0,win,Gen.G|Gen.G|Gen.G,1843.6,1869.3,1702.0,1676.3,25.7,25.7,False
+LOLTMNT02_487095,2026-11-05 22:13:02,WLDs,0,Bilibili Gaming,Dplus Kia,3,0,win,Bilibili Gaming|Bilibili Gaming|Bilibili Gaming,1729.4,1767.7,1703.7,1665.5,38.3,38.3,False
+LOLTMNT02_488135,2026-11-06 22:13:16,WLDs,0,T1,Karmine Corp,3,1,win,T1|T1|Karmine Corp|T1,1698.5,1727.1,1720.8,1692.1,28.6,28.6,False
+LOLTMNT02_487213,2026-11-07 22:14:27,WLDs,0,Gen.G,Invictus Gaming,3,0,win,Gen.G|Gen.G|Gen.G,1869.3,1889.4,1667.0,1646.9,20.1,20.1,False
+LOLTMNT02_488293,2026-11-08 22:14:09,WLDs,0,Bilibili Gaming,T1,3,1,win,Bilibili Gaming|T1|Bilibili Gaming|Bilibili Gaming,1767.7,1789.2,1727.1,1705.6,21.5,21.5,False
 LOLTMNT01_482908,2026-11-10 05:12:28,LCP,0,Nothin'Here,FENNEL,3,0,win,Nothin'Here|Nothin'Here|Nothin'Here,1500.0,1572.0,1793.3,1721.3,72.0,72.0,True
-LOLTMNT01_484077,2026-11-10 08:00:50,LCP,0,Saigon Warriors,Team Gromp,3,0,win,Saigon Warriors|Saigon Warriors|Saigon Warriors,1632.1,1658.8,1500.0,1473.4,26.6,26.6,False
+LOLTMNT01_484077,2026-11-10 08:00:50,LCP,0,Saigon Warriors,Team Gromp,3,0,win,Saigon Warriors|Saigon Warriors|Saigon Warriors,1630.4,1657.3,1500.0,1473.2,26.8,26.8,False
 LOLTMNT01_484190,2026-11-11 09:13:32,LCP,0,Ground Zero Gaming,Frank Esports,3,2,win,Frank Esports|Frank Esports|Ground Zero Gaming|Ground Zero Gaming|Ground Zero Gaming,1402.4,1456.0,1610.9,1557.3,53.6,53.6,True
-LOLTMNT01_484306,2026-11-12 06:09:01,LCP,0,Saigon Warriors,Nothin'Here,3,0,win,Saigon Warriors|Saigon Warriors|Saigon Warriors,1658.8,1690.2,1572.0,1540.6,31.4,31.4,False
-LOLTMNT01_485199,2026-11-13 06:12:22,LCP,0,Saigon Warriors,DetonatioN FocusMe,3,1,win,Saigon Warriors|DetonatioN FocusMe|Saigon Warriors|Saigon Warriors,1690.2,1670.8,1260.9,1280.3,-19.4,19.4,False
-LOLTMNT02_487405,2026-11-14 19:53:13,WLDs,0,Bilibili Gaming,Gen.G,3,1,win,Gen.G|Bilibili Gaming|Bilibili Gaming|Bilibili Gaming,1789.8,1834.4,1889.5,1844.9,44.6,44.6,True
+LOLTMNT01_484306,2026-11-12 06:09:01,LCP,0,Saigon Warriors,Nothin'Here,3,0,win,Saigon Warriors|Saigon Warriors|Saigon Warriors,1657.3,1688.8,1572.0,1540.4,31.5,31.5,False
+LOLTMNT01_485199,2026-11-13 06:12:22,LCP,0,Saigon Warriors,DetonatioN FocusMe,3,1,win,Saigon Warriors|DetonatioN FocusMe|Saigon Warriors|Saigon Warriors,1688.8,1669.5,1260.9,1280.2,-19.3,19.3,False
+LOLTMNT02_487405,2026-11-14 19:53:13,WLDs,0,Bilibili Gaming,Gen.G,3,1,win,Gen.G|Bilibili Gaming|Bilibili Gaming|Bilibili Gaming,1789.2,1833.9,1889.4,1844.8,44.7,44.7,True
